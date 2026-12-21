@@ -1,6 +1,14 @@
 {
 	"versions": [
 		{
+			"package_version": "0.7.9",
+			"dowload_url": "https://github.com/BowserCrusher/UltrakillPoptracker/archive/refs/tags/0.7.9/UltrakillPoptracker.zip",
+			"sha256": "20B3B410BD425303C36E805B89C9019275C3AC691EF4C90F13142C37B49D5DB2",
+			"changelog": [
+				"Updated logic to be like 3.5.7"
+			]
+		},
+		{
 			"package_version": "0.7.8",
 			"dowload_url": "https://github.com/BowserCrusher/UltrakillPoptracker/archive/refs/tags/0.7.8/UltrakillPoptracker.zip",
 			"sha256": "F0DF36D3B6CAED94B4BCAAA308FE235EB16CF8CD7CF352C233B93FE943CD88FC",
