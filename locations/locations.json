@@ -1689,18 +1689,18 @@
 					{
 						"name": "Cleared 7-4",
 						"visibility_rules": ["$goal_not|goal74"],
-						"access_rules": ["slide,$can_break_idol_em,arm2,$good_weapon,$can_break_gutterman_shield","slide,$can_break_idol_em,$slam_storage,$good_weapon,$can_break_gutterman_shield","slide,$can_break_idol_em,$rocket_ride,$good_weapon,$can_break_gutterman_shield"],
+						"access_rules": ["slide,$can_break_idol_em,arm2,$good_weapon","slide,$can_break_idol_em,$slam_storage,$good_weapon","slide,$can_break_idol_em,$rocket_ride,$good_weapon"],
 						"hosted_item": "lvlcomplete"
 					},
 					{
 						"name": "Goal Cleared",
 						"visibility_rules": ["goal74,$goal_reach"],
-						"access_rules": ["slide,$can_break_idol_em,arm2,$good_weapon,$can_break_gutterman_shield","slide,$can_break_idol_em,$slam_storage,$good_weapon,$can_break_gutterman_shield,$not_pgoal","slide,$can_break_idol_em,$rocket_ride,$good_weapon,$can_break_gutterman_shield,$not_pgoal"]
+						"access_rules": ["slide,$can_break_idol_em,arm2,$good_weapon","slide,$can_break_idol_em,$slam_storage,$good_weapon,$not_pgoal","slide,$can_break_idol_em,$rocket_ride,$good_weapon,$not_pgoal"]
 					},
 					{
 						"name": "Don't fight the security system",
 						"visibility_rules": ["challenge"],
-						"access_rules": ["slide,$can_break_idol_em,arm2,$can_zap,$good_weapon,$can_break_gutterman_shield","slide,$can_break_idol_em,$slam_storage,$can_zap,$good_weapon,$can_break_gutterman_shield","slide,$can_break_idol_em,$rocket_ride,$can_zap,$good_weapon,$can_break_gutterman_shield"]
+						"access_rules": ["slide,$can_break_idol_em,arm2,$can_zap,$good_weapon","slide,$can_break_idol_em,$slam_storage,$can_zap,$good_weapon","slide,$can_break_idol_em,$rocket_ride,$can_zap,$good_weapon"]
 					},
 					{
 						"name": "P Rank",
@@ -1891,32 +1891,32 @@
 					},
 					{
 						"name": "Secret #4",
-						"access_rules": ["$good_weapon,slide,$can_break_gutterman_shield"]
+						"access_rules": ["$good_weapon,slide,$can_break_idol,$can_break_gutterman_shield"]
 					},
 					{
 						"name": "Secret #5",
-						"access_rules": ["$exit_8_3,$can_break_gutterman_shield"]
+						"access_rules": ["$exit_8_3"]
 					},
 					{
 						"name": "Cleared 8-3",
 						"visibility_rules": ["$goal_not|goal83"],
-						"access_rules": ["$exit_8_3,$can_break_gutterman_shield"],
+						"access_rules": ["$exit_8_3"],
 						"hosted_item": "lvlcomplete"
 					},
 					{
 						"name": "Goal Cleared",
 						"visibility_rules": ["goal83,$goal_reach"],
-						"access_rules": ["$exit_8_3,$can_break_gutterman_shield"]
+						"access_rules": ["$exit_8_3"]
 					},
 					{
 						"name": "Kill a Power with terminal velocity",
 						"visibility_rules": ["challenge"],
-						"access_rules": ["$exit_8_3,arm0,$can_break_gutterman_shield"]
+						"access_rules": ["$exit_8_3,arm0"]
 					},
 					{
 						"name": "P Rank",
 						"visibility_rules": ["prank"],
-						"access_rules": ["$exit_8_3,$can_break_gutterman_shield"]
+						"access_rules": ["$exit_8_3"]
 					}
 				],
 				"map_locations": [
